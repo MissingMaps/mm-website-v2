@@ -40,7 +40,7 @@ register_body: |-
   **How to register:**
 
   1. Click on the [“Register Your Event”](https://osmcal.org/event/add/) button
-  2. Include “**Missing Maps**” or “**Mapathon**” in the event name (e.g., “January Missing Maps Mapathon in Prague”)
+  2. Include “**Missing Maps**” in the event name (e.g., “January Missing Maps Mapathon in Prague”)
   3. Fill out all the other details and **Save Event**
 
   Your event should appear in a few moments on [OSMCal](https://osmcal.org/) and the following day in the [Events Calendar](/events/) on the **Missing Maps Website**.

@@ -1,5 +1,5 @@
 // assets/js/fetch-osmcal-events.js
-// Fetch Missing Maps / Mapathon events from osmcal.org
+// Fetch Missing Maps events from osmcal.org
 // and save them into the root _data/osmcal.json for Jekyll.
 
 import fs from 'fs';
@@ -27,11 +27,11 @@ async function fetchOsmcalEvents() {
     const events = await response.json();
     console.log(`Fetched ${events.length} total events`);
 
-    // Filter: name contains "missing maps" or "mapathon" (case-insensitive)
+    // Filter: name contains "missing maps" (case-insensitive)
     const filteredEvents = events.filter(event => {
       if (!event.name) return false;
       const n = event.name.toLowerCase();
-      return n.includes('missing maps') || n.includes('mapathon');
+      return n.includes('missing maps');
     });
 
     console.log(`Found ${filteredEvents.length} relevant events`);
